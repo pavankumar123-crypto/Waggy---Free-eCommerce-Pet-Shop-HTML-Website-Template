@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waggy - Free eCommerce Pet Shop HTML Website Template</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <Style>
+        img {
+            height: 65px;
+            width: 200px;
+        }
+
+        .SearchEngine {
+            height: 50px;
+            width: 500px;
+        }
+
+        .header {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            margin-right: 70px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .tabs {
+            cursor: pointer;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .icons {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 30px;
+            font-size: x-large;
+            cursor: pointer;
+        }
+
+        .headers {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-left: 70px;
+            margin-right: 100px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .body {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 100px;
+            margin-top: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        button {
+            padding: 20px;
+            padding-left: 40px;
+            padding-right: 40px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .category {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: center;
+            margin-top: 20px;
+            color: #41403e;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .head {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 70px;
+            padding-right: 120px;
+            margin-top: 70px;
+        }
+
+        .images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: flex-start;
+            color: #41403e;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .image {
+            border: none;
+            border-radius: 6px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            gap: 10px;
+            cursor: pointer;
+            
+
+        }
+
+        .imagess {
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: flex-start;
+            color: #41403e;
+            padding-left: 30px;
+            gap: 50px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .body2 {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-top: 80px;
+            padding: 250px;
+        }
+
+        .quote {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .register {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 80px;
+            padding: 70px;
+            background-color: #F9F3EC;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .imagesss {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 130px;
+        }
+
+        .imgagessss {
+            height: 200px;
+            width: 250px;
+            border-radius: 5px;
+        }
+
+        .footer {
+
+
+
+            padding: 70px 100px 20px;
+
+            background: #f8f8f8;
+
+        }
+
+        .footer-container {
+
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 80px;
+
+        }
+
+        .footer-box h3 {
+
+            font-size: 38px;
+
+            font-family: cursive;
+
+            font-weight: 400;
+
+            margin-bottom: 20px;
+
+        }
+
+        .footer-box p {
+
+            color: #777;
+
+            font-size: 20px;
+
+        }
+
+        .footer-box ul {
+
+            list-style: none;
+
+            padding: 0;
+
+        }
+
+        .footer-box ul li {
+
+            margin-bottom: 18px;
+            cursor: pointer;
+
+        }
+
+        .footer-box ul li:hover {
+
+            color: brown;
+        }
+
+        hr {
+
+            margin: 80px 0 25px;
+
+            border: 1px solid #ddd;
+
+        }
+
+        .copyright {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            color: #777;
+
+            font-size: 20px;
+
+        }
+
+        .copyright span {
+
+            font-weight: 700;
+
+        }
+
+        .click:hover {
+
+            color: brown;
+
+        }
+
+        button:hover {
+
+            color: white;
+            background-color: brown;
+        }
+    </Style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="./logo.png" alt="Pet Home Page">
+            <div>
+                <input type="text" placeholder="Search For More Than 10,000 Products" class="SearchEngine">
+            </div>
+            <div class="Text">
+                <p
+                    style="font-weight: lighter; font-size: medium; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: end;">
+                    Phone</p>
+                <!-- <br> -->
+                +91-9491411478
+            </div>
+            <div class="Text">
+                <p
+                    style="font-weight: lighter; font-size: medium; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: end;">
+                    Email</p>
+                <!-- <br> -->
+                pavankumararavapalli31@gmail.com
+            </div>
+        </div>
+        <hr>
+        <div class="headers">
+            <div>
+                <!-- <p>Shop by Category</p> -->
+                <select style="height: 40px; border: none; cursor: pointer;">
+                    <option>Shop by Category</option>
+                    <option>Hoodies</option>
+                    <option>Pet Food</option>
+                    <option>Cats</option>
+                    <option>Dogs</option>
+                </select>
+            </div>
+            <div class="tabs">
+                <div class="click">
+                    <p>Home</p>
+                </div>
+                <div class="click">
+                    <p>Pages</p>
+                </div>
+                <div class="click">
+                    <p>Shop</p>
+                </div>
+                <div class="click">
+                    <p>Blog</p>
+                </div>
+                <div class="click">
+                    <p>Contact</p>
+                </div>
+                <div class="click">
+                    <p>Others</p>
+                </div>
+            </div>
+            <div>
+                <div class="icons">
+                    <i class="fa-solid fa-user"></i>
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+        <div class="body" style="background-color: #F9F3EC; height: 600px;">
+            <img src="./banner-img.png" style="height: 500px; width: 500px;">
+            <div>
+                <p style="font-size: x-large; color: #dead6f;"> Save 10 - 20 % OFF</p>
+                <h1 style="font-size: 60px ; padding-right: 150px;">Best Destination <br> For Your Pets</h1>
+                <button style="border-radius: 3px; background-color: #F9F3EC; border: 1px solid;">Shop Now</button>
+            </div>
+        </div>
+        <div class="category">
+            <div>
+                <img src="./icon_1.png" alt="Food" style="height: 125px; border-radius: 10px;">
+                <h2>Foodies</h2>
+            </div>
+            <div>
+                <img src="./icon_2.png" alt="Birds" style="height: 125px; border-radius: 10px;">
+                <h2>Birdshop</h2>
+            </div>
+            <div>
+                <img src="./icon_3.png" alt="Dogs" style="height: 125px; border-radius: 10px;">
+                <h2>Dogshop</h2>
+            </div>
+            <div>
+                <img src="./icon_4.png" alt="Fishes" style="height: 125px; border-radius: 10px;">
+                <h2>Fishshop</h2>
+            </div>
+            <div>
+                <img src="./icon_5.png" alt="Cats" style="height: 125px; border-radius: 10px;">
+                <h2>Catshop</h2>
+            </div>
+
+        </div>
+        <div class="shopping">
+            <div class="head">
+                <h1 style="font-size: 58px; color: #41403e;">Pet Clothing</h1>
+                <button style="padding: 20px 48px; cursor: pointer; border: 1px solid; border-radius: 10px;">Shop
+                    Now</button>
+            </div>
+            <div class="images">
+                <div>
+                    <img src="./image1.webp" alt="Grey Hoodie" style="height: 250px; width: 240px;" class="image">
+                    <h1>Grey Hoodie</h1>
+                    <h2>Rs.850</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image02.jpg" alt="Denim Jumpsuit" style="height: 250px; width: 240px;" class="image">
+                    <h1>Denim Jumpsuit</h1>
+                    <h2>Rs.1550</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image03.webp" alt="Pink T-Shirt" style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog Pink T-Shirt</h1>
+                    <h2>Rs.1150</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image04.webp" alt="Black Dress" style="height: 250px; width: 240px;" class="image">
+                    <h1>Black Dress</h1>
+                    <h2>Rs.1050</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px;  border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="shopping">
+            <div class="head">
+                <h1 style="font-size: 58px; color: #41403e;">Pet Foodies</h1>
+                <button style="padding: 20px 48px; cursor: pointer; border: 1px solid; border-radius: 10px;">Shop
+                    Now</button>
+            </div>
+            <div class="imagess">
+                <div>
+                    <img src="./image05.jpg" alt="Dog Brush" style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog Brush</h1>
+                    <h2>Rs.850</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image06.jpg" alt="Dog food" style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog food</h1>
+                    <h2>Rs.1550</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image07.jpg" alt="Pulsitos" style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog Pulsitos</h1>
+                    <h2>Rs.1150</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image08.jpg" alt="Butcher's Gastronomia Junior wet dog food made with chicken and lamb"
+                        style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog food</h1>
+                    <h2>Rs.1050</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px;  border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image09.jpg" alt="Dog Biscuit" style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog Biscuit</h1>
+                    <h2>Rs.1050</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px;  border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image010.jpg" alt=" Love Corn Smoked BBQ" style="height: 250px; width: 240px;"
+                        class="image">
+                    <h1>Smoked BBQ</h1>
+                    <h2>Rs.1050</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px;  border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image012.jpg" alt="Butcher's Gastronomia Junior wet dog food made with chicken and lam"
+                        style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog food</h1>
+                    <h2>Rs.1050</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px;  border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image013.jpg" alt="Caramel Candy" style="height: 250px; width: 240px;" class="image">
+                    <h1>Caramel Candy</h1>
+                    <h2>Rs.100</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px;  border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="body2" style="background-color: #F9F3EC; height: 300px;">
+            <div>
+                <p style="font-size: xx-large; color: #dead6f;"> Upto 40% off</p>
+                <h1
+                    style="font-size: 60px ; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding-right: 150px;">
+                    Clearance <br>Sale !!!</h1>
+                <button style="border-radius: 3px; background-color: #F9F3EC;  border: 1px solid;">Shop Now</button>
+            </div>
+            <div>
+                <img src="./Cute Dog-img2.png" style="height: 550px; width: auto;">
+            </div>
+        </div>
+        <div class="quote" style="font-size: 30px;">
+            <img src="./Screenshot 2026-06-12 231017.png" style="height: 200px; width: 200px;">
+
+            <div>
+                <blockquote style="margin-top: 180px; font-size: xx-large ; color: #908f90; font-style: italic;">At the
+                    core of our practice
+                    is the idea that cities are the <br> incubators of our greatest achivements, and the best <br> hope
+                    for a sustainable future.</blockquote>
+                <p style="padding-left: 50px; font-weight: lighter;">- Joshima Lin</p>
+            </div>
+        </div>
+        <div class="shopping">
+            <div class="head">
+                <h1 style="font-size: 58px; color: #41403e;">Best Selling</h1>
+                <button style="padding: 20px 48px; cursor: pointer; border: 1px solid; border-radius: 10px;">Shop
+                    Now</button>
+            </div>
+            <div class="images">
+                <div>
+                    <img src="./image1.webp" alt="Grey Hoodie" style="height: 250px; width: 240px;" class="image">
+                    <h1>Grey Hoodie</h1>
+                    <h2>Rs.850</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image06.jpg" alt="Dog food" style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog food</h1>
+                    <h2>Rs.1550</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image03.webp" alt="Pink T-Shirt" style="height: 250px; width: 240px;" class="image">
+                    <h1>Dog Pink T-Shirt</h1>
+                    <h2>Rs.1150</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px; border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image013.jpg" alt="Caramel Candy" style="height: 250px; width: 240px;" class="image">
+                    <h1>Caramel Candy</h1>
+                    <h2>Rs.100</h2>
+                    <div class="buttons">
+                        <Button style="border-radius: 10px; border: 1px solid;">Add to Cart</Button>
+                        <button style="border-radius: 10px;  border: 1px solid;"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="register">
+
+            <form>
+                <h1
+                    style="justify-content: center; align-items: center; display: flex; color: #41403e; font-size: 58px;">
+                    Get 20% Off on</h1>
+                <h1
+                    style="justify-content: center; align-items: center; display: flex; color: #dead6f; font-size: 58px;">
+                    First Purchase</h1>
+                <label for="Email" style="font-size: 30px;"></label>
+                <input type="email" placeholder="Enter your Email..." id="Email"
+                    style="height: 50px; width: 500px; margin-top: 16px;">
+                <br>
+                <label for="tel" style="font-size: 30px;"></label>
+                <input type="tel" placeholder="Phone Number..." id="tel"
+                    style="height: 50px; width: 500px; margin-top: 16px;">
+                <br>
+                <label for="Password" style="font-size: 30px;"></label>
+                <input type="password" placeholder="Password..." id="Password"
+                    style="height: 50px; width: 500px; margin-top: 16px;">
+                <button class="register"
+                    style="padding: 20px 48px; cursor: pointer; border: 1px solid; border-radius: 10px; margin-top: 16px; background-color: #41403e; color: white;">Register
+                    It Now</button>
+            </form>
+        </div>
+        <div class="shopping">
+            <div class="head">
+                <h1 style="font-size: 58px; color: #41403e;">Latest Blog Post</h1>
+                <button style="padding: 20px 48px; cursor: pointer; border: 1px solid; border-radius: 10px;">Read It
+                    All</button>
+            </div>
+            <div class="images">
+                <div>
+                    <img src="./image017.webp" alt="Grey Hoodie" style="height: 280px; width: 300px;" class="image">
+                    <h1>Best home for your pets</h1>
+                    <p>At the core of our practice is the idea that cities <br> are the incubators of our greatest
+                        achievements, <br> and the best hope for a sustainable future.</p>
+                    <div class="buttons">
+                        <a href="">Read More</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image018.webp" alt="Dog food" style="height: 280px; width: 300px;" class="image">
+                    <h1>10 Reasons to be helpful <br> towards any animals</h1>
+                    <p>At the core of our practice is the idea that cities <br> are the incubators of our greatest
+                        achievements, <br> and the best hope for a sustainable future.</p>
+                    <div class="buttons">
+                        <a href="">Read More</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="./image019.jpg" alt="Pink T-Shirt" style="height: 280px; width: 300px;" class="image">
+                    <h1>How to know your <br> pet is hungry</h1>
+                    <p>At the core of our practice is the idea that cities <br> are the incubators of our greatest
+                        achievements, <br> and the best hope for a sustainable future.</p>
+                    <div class="buttons">
+                        <a href="">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="category">
+            <div>
+                <img src="./equal_icon_01.png" alt="Food" style="height: 125px; border-radius: 10px; margin-top: 80px;">
+                <h2 style="padding-left: 45px;">Free Delivery</h2>
+                <p style="padding-left: 45px;">Lorem ipsum dolor sit amet,<br> consectetur adipi elit.</p>
+            </div>
+            <div>
+                <img src="./equal_icon_02.png" alt="Birds"
+                    style="height: 125px; border-radius: 10px; margin-top: 80px;">
+                <h2 style="padding-left: 45px;">100% secure payment</h2>
+                <p style="padding-left: 45px;">Lorem ipsum dolor sit amet,<br> consectetur adipi elit.</p>
+            </div>
+            <div>
+                <img src="./equal_icon_03.png" alt="Dogs" style="height: 125px; border-radius: 10px; margin-top: 80px;">
+                <h2 style="padding-left: 45px;">Daily Offer</h2>
+                <p style="padding-left: 45px;">Lorem ipsum dolor sit amet,<br> consectetur adipi elit.</p>
+            </div>
+            <div>
+                <img src="./equal_icon_04.png" alt="Fishes"
+                    style="height: 125px; border-radius: 10px; margin-top: 80px;">
+                <h2 style="padding-left: 45px;">Quality guarantee</h2>
+                <p style="padding-left: 45px;">Lorem ipsum dolor sit amet,<br> consectetur adipi elit.</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+
+            <div class="footer-container">
+
+                <div class="footer-box" style="margin-top: 50px;">
+
+                    <img src="./logo.png" class="logo">
+
+                    <p>
+                        Subscribe to our newsletter to get
+                        updates about our grand offers.
+                    </p>
+
+                </div>
+
+                <div class="footer-box">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+
+                        <li>Home</li>
+
+                        <li>About us</li>
+
+                        <li>Offer</li>
+
+                        <li>Services</li>
+
+                        <li>Contact Us</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-box">
+
+                    <h3>Help Center</h3>
+
+                    <ul>
+
+                        <li>FAQs</li>
+
+                        <li>Payment</li>
+
+                        <li>Returns & Refunds</li>
+
+                        <li>Checkout</li>
+
+                        <li>Delivery Information</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-box">
+
+                    <h3>Our Newsletter</h3>
+
+                    <p>
+                        Subscribe to our newsletter to get
+                        updates about our grand offers.
+                    </p>
+
+                    <div class="newsletter">
+
+                        <input type="email" placeholder="Enter Your Email Here">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="copyright">
+
+                <p>© 2023 Waggy. All rights reserved.</p>
+
+                <p>
+                    Free HTML Template by
+                    <span>TemplatesJungle</span>
+                    Distributed by
+                    <span>ThemeWagon</span>
+                </p>
+
+            </div>
+
+        </footer>
+    </div>
+</body>
+
+</html>
